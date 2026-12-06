@@ -1,0 +1,2063 @@
+{
+  "schema": 1,
+  "sync_date": "2026-12-06",
+  "bytes": 447124,
+  "sha256": "5e651f72923527f7c430b771bd51a012198c3184ba2e94886bde71c6a282fc20",
+  "input_records": 104,
+  "source_counts": {
+    "merged": 96,
+    "omitted": 2
+  },
+  "sections": {
+    "General": 1,
+    "Host": 432,
+    "Rule": 3299,
+    "URL Rewrite": 845,
+    "Header Rewrite": 5,
+    "Body Rewrite": 296,
+    "Map Local": 804,
+    "Script": 231,
+    "Panel": 9,
+    "MITM": 2
+  },
+  "duplicates": {
+    "Rule": 835,
+    "URL Rewrite": 56,
+    "Body Rewrite": 4,
+    "Map Local": 1
+  },
+  "policies": [
+    "DIRECT",
+    "REJECT",
+    "REJECT-DROP",
+    "REJECT-NO-DROP",
+    "REJECT-TINYGIF",
+    "全球手动场景",
+    "美国手动策略"
+  ],
+  "mitm_hostnames": 1509,
+  "script_http_counts": {
+    "206": 102,
+    "200": 22,
+    "404": 1
+  },
+  "modules": [
+    {
+      "id": 1,
+      "slug": "xiaomaobaiducloud",
+      "name": "XiaoMaoBaiDuCloud.js",
+      "record_ids": [
+        1
+      ],
+      "url": "dist/xiaomaobaiducloud.sgmodule",
+      "status": "merged",
+      "contributed_lines": 20,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": "local",
+      "source_sha256": "83f0f400b21a487fb7a8ae98025c963623b0f594c2542ee7ed0b9180df6db82c",
+      "expanded_arguments": []
+    },
+    {
+      "id": 2,
+      "slug": "bdcloud",
+      "name": "bdcloud.js",
+      "record_ids": [
+        2
+      ],
+      "url": "dist/bdcloud.sgmodule",
+      "status": "merged",
+      "contributed_lines": 1,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": "local",
+      "source_sha256": "dd85335c69d66c0cc7ef665a74383d5c1ac43a5c14384d46e4e9e56ddab542ae",
+      "expanded_arguments": []
+    },
+    {
+      "id": 3,
+      "slug": "webpage",
+      "name": "WebPage",
+      "record_ids": [
+        3
+      ],
+      "url": "dist/webpage.sgmodule",
+      "status": "merged",
+      "contributed_lines": 31,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": "local",
+      "source_sha256": "61fb563052f0db8e1991a57bc2924ff5e451e477e377c0eaaa8dd17650c99abb",
+      "expanded_arguments": []
+    },
+    {
+      "id": 4,
+      "slug": "telegram-turrit",
+      "name": "Telegram重定向",
+      "record_ids": [
+        4
+      ],
+      "url": "https://raw.githubusercontent.com/Likhixang/Egerny/HEAD/sgmodule/TelegramOpenLink.sgmodule",
+      "status": "merged",
+      "contributed_lines": 10,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "aeb844b63fbc6160b6bf75dcf5dacab53a3bed3354020d57301c83c0b78443fc",
+      "expanded_arguments": [
+        "Client"
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "tag-profile",
+      "name": "TAG Profile",
+      "record_ids": [
+        5
+      ],
+      "url": "https://nys4f2st.nvidia.cn.com:8443/tag.sgmodule",
+      "status": "merged",
+      "contributed_lines": 430,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "2540b62fb7992477e7cdddaaecc2ab9e2a0e461349467f68fcba9e2676c64a65",
+      "expanded_arguments": []
+    },
+    {
+      "id": 6,
+      "slug": "sub-store",
+      "name": "Sub-Store(配置)",
+      "record_ids": [
+        6
+      ],
+      "url": "https://raw.githubusercontent.com/sub-store-org/Sub-Store/HEAD/config/Surge.sgmodule",
+      "status": "merged",
+      "contributed_lines": 3,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "cebcf2115a8a633d39269e3696f8c34c1d09b2a90238566ba6b1ee211c1e3f74",
+      "expanded_arguments": [
+        "ability",
+        "cors",
+        "cronexp",
+        "engine",
+        "max_size",
+        "produce",
+        "produce_col",
+        "produce_cronexp",
+        "produce_sub",
+        "sync",
+        "sync_success_notify",
+        "timeout"
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "boxjs",
+      "name": "BoxJs脚本管理",
+      "record_ids": [
+        7
+      ],
+      "url": "https://raw.githubusercontent.com/chavyleung/scripts/HEAD/box/rewrite/boxjs.rewrite.surge.sgmodule",
+      "status": "merged",
+      "contributed_lines": 1,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "dde7ad18fbb504638983b1363525ed8f64adeb9b2c5521889624038ec8fbd8e0",
+      "expanded_arguments": []
+    },
+    {
+      "id": 8,
+      "slug": "script-hub",
+      "name": "Script-Hub",
+      "record_ids": [
+        8
+      ],
+      "url": "https://raw.githubusercontent.com/Script-Hub-Org/Script-Hub/main/modules/script-hub.surge.sgmodule",
+      "status": "merged",
+      "contributed_lines": 4,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "8c636a21b147d02473a4680508f756951e8512c588733ba80c90539175e7b279",
+      "expanded_arguments": [
+        "Notify"
+      ]
+    },
+    {
+      "id": 10,
+      "slug": "netease-music",
+      "name": "网易云音乐去广告",
+      "record_ids": [
+        10
+      ],
+      "url": "https://raw.githubusercontent.com/Yu9191/NeteasemusicAd/HEAD/wyy.sgmodule",
+      "status": "merged",
+      "contributed_lines": 23,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "69f5fe58fa513e842e6e6fc057d948511902a2968ed0d7c4dd9d146bda7a9532",
+      "expanded_arguments": [
+        "你的专属歌单",
+        "关注",
+        "发现",
+        "发现自定义名称",
+        "听书",
+        "心动",
+        "我的自定义名称",
+        "排行榜",
+        "推荐专属歌单",
+        "推荐歌单",
+        "搜索",
+        "播客",
+        "最近常听",
+        "每日推荐",
+        "活动Tab",
+        "漫游",
+        "漫游自定义名称",
+        "私房推荐歌曲",
+        "笔记",
+        "笔记自定义名称",
+        "红心相似歌曲",
+        "问候语",
+        "雷达歌单",
+        "音乐",
+        "音乐合伙人",
+        "首页自定义名称"
+      ]
+    },
+    {
+      "id": 12,
+      "slug": "github-mirror",
+      "name": "Github加速（其它）",
+      "record_ids": [
+        12
+      ],
+      "url": "https://raw.githubusercontent.com/zwjtano/kelee-loon-surge-modules/master/modules/Switch_github_mirror.sgmodule",
+      "status": "omitted",
+      "contributed_lines": 0,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "91eedc0b382f5019bb043ca112ba850c59167fdb554aafd925767ae0a38e1949",
+      "reason": "镜像重定向脚本实测 HTTP 404，仅剩失去用途的镜像站规则与 MITM。"
+    },
+    {
+      "id": 13,
+      "slug": "prevent-dns-leaks",
+      "name": "DNS防泄露(其它)",
+      "record_ids": [
+        13
+      ],
+      "url": "dist/prevent-dns-leaks.sgmodule",
+      "status": "merged",
+      "contributed_lines": 21,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": "local",
+      "source_sha256": "b8d8f5d80525bc9a5bb3640fa7a8e5e3594fd80ae6cacf08308a4ef92798588f",
+      "expanded_arguments": []
+    },
+    {
+      "id": 15,
+      "slug": "jjhl",
+      "name": "极简汇率chxm1023 2",
+      "record_ids": [
+        15
+      ],
+      "url": "dist/jjhl.sgmodule",
+      "status": "merged",
+      "contributed_lines": 1,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": "local",
+      "source_sha256": "2bcba67e8535a5bd862a2068e2c70ae4655c88f1780bd414b2ccc07e1f080c12",
+      "expanded_arguments": []
+    },
+    {
+      "id": 16,
+      "slug": "jijianhuilv",
+      "name": "极简汇率chxm1023",
+      "record_ids": [
+        16
+      ],
+      "url": "https://raw.githubusercontent.com/BlackSpacee/Surge/HEAD/Module/UnlockVip/Jijianhuilv.sgmodule",
+      "status": "merged",
+      "contributed_lines": 1,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "fb77068d1e6f1053eb63a550c2738e3dc28fbc9ba8771744863ff7a1cd6ddced",
+      "expanded_arguments": []
+    },
+    {
+      "id": 19,
+      "slug": "today-weather",
+      "name": "今日天气",
+      "record_ids": [
+        19
+      ],
+      "url": "https://yfamilys.com/sgmodule/tianqi.sgmodule",
+      "status": "merged",
+      "contributed_lines": 2,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "0aa10f4391236ceacc35299c17dc3ebc834f3edad0b93db618930271d355f9b9",
+      "expanded_arguments": []
+    },
+    {
+      "id": 24,
+      "slug": "ippure",
+      "name": "IPPure",
+      "record_ids": [
+        24
+      ],
+      "url": "https://raw.githubusercontent.com/ifflagged/Romeo/HEAD/Modules/Surge/mist-whisper/Official/Panel_IPPure.sgmodule",
+      "status": "merged",
+      "contributed_lines": 3,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "e8a0a2da1eb3cc8cf512e3eca3887ee49938d814b2bc84d97d610a2ce6826afd",
+      "expanded_arguments": [
+        "MarkIP",
+        "Proxy"
+      ]
+    },
+    {
+      "id": 25,
+      "slug": "iringo-news",
+      "name": "Apple News",
+      "record_ids": [
+        25
+      ],
+      "url": "https://github.com/NSRingo/News/releases/download/v3.2.1/iRingo.News.sgmodule",
+      "status": "merged",
+      "contributed_lines": 5,
+      "omissions": [],
+      "policy_mappings": {
+        "🇺🇸美国": "美国手动策略"
+      },
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "a0c61d226ff9c3070f91f4650b0ecf74a4247e460f737a07ce3c97c3f3fc7dd3",
+      "expanded_arguments": [
+        "CountryCode",
+        "LogLevel",
+        "NewsPlusUser",
+        "Proxy"
+      ]
+    },
+    {
+      "id": 27,
+      "slug": "camscanner",
+      "name": "扫描全能王解锁",
+      "record_ids": [
+        27
+      ],
+      "url": "https://yfamilys.com/module/camscanner.sgmodule",
+      "status": "merged",
+      "contributed_lines": 1,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "945548e62374be38763a6b27091b3ad3e1d008e1b62c818969da0a874bc1e7d7",
+      "expanded_arguments": []
+    },
+    {
+      "id": 28,
+      "slug": "wps",
+      "name": "WPS会员",
+      "record_ids": [
+        28
+      ],
+      "url": "https://raw.githubusercontent.com/I-am-R-E/Functional-Store-Hub/HEAD/WPSOffice/Surge.sgmodule",
+      "status": "merged",
+      "contributed_lines": 1,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "90344c092a4bcd50320ef30a7c2cb0529fdd9c0704a514ba6543ad04eb7e40bc",
+      "expanded_arguments": []
+    },
+    {
+      "id": 29,
+      "slug": "zhiyinmanke",
+      "name": "知音漫客会员",
+      "record_ids": [
+        29
+      ],
+      "url": "https://yfamilys.com/module/zymk.module",
+      "status": "merged",
+      "contributed_lines": 1,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "18563e8fc4c1fc7e897fdf2c2e768e1e86b336aedacfa3b5e376d43f4a9aca55",
+      "expanded_arguments": []
+    },
+    {
+      "id": 30,
+      "slug": "adguard",
+      "name": "Adguard会员",
+      "record_ids": [
+        30,
+        76
+      ],
+      "url": "https://yfamilys.com/module/adguard.module",
+      "status": "merged",
+      "contributed_lines": 1,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "c865892a5c3f82ff33f988e760e9d2a08381a24c1992eef989185e5e6378bccd",
+      "expanded_arguments": []
+    },
+    {
+      "id": 38,
+      "slug": "colorweather",
+      "name": "colorweather.plugin",
+      "record_ids": [
+        38
+      ],
+      "url": "dist/colorweather.sgmodule",
+      "status": "merged",
+      "contributed_lines": 1,
+      "omissions": [
+        {
+          "section": "Script",
+          "reason": "HTTP 404",
+          "url": "https://raw.githubusercontent.com/WeiRen0/Scripts/main/cytq.js"
+        }
+      ],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": "local",
+      "source_sha256": "fcfb10d4c51a0cd0a51771b0e91b93f1c4191ce6145c8dca9a50d549f702e54c",
+      "expanded_arguments": []
+    },
+    {
+      "id": 39,
+      "slug": "caiyun-cron",
+      "name": "caiyun_cron.module",
+      "record_ids": [
+        39
+      ],
+      "url": "https://yfamilys.com/module/caiyun_cron.module",
+      "status": "merged",
+      "contributed_lines": 1,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "ea5d2a2a3821bc0be6096c82ea0b0a10a488eda9de8ae4df6c48fc10ebd0bfcd",
+      "expanded_arguments": []
+    },
+    {
+      "id": 40,
+      "slug": "caiyun-legacy",
+      "name": "caiyun.module",
+      "record_ids": [
+        40
+      ],
+      "url": "https://yfamilys.com/module/caiyun.module",
+      "status": "merged",
+      "contributed_lines": 1,
+      "omissions": [
+        {
+          "section": "Script",
+          "reason": "HTTP 404",
+          "url": "https://raw.githubusercontent.com/WeiRen0/Scripts/main/cytq.js"
+        }
+      ],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "d63253c7c59f7a671b21ae968f8b4abf3edc456089a9354e6ecc2b74fa34baa1",
+      "expanded_arguments": []
+    },
+    {
+      "id": 41,
+      "slug": "caiyun-fmz",
+      "name": "彩云天气",
+      "record_ids": [
+        41
+      ],
+      "url": "https://github.com/fmz200/wool_scripts/raw/main/Surge/module/split/partC/CaiYunWeather.sgmodule",
+      "status": "merged",
+      "contributed_lines": 2,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "904dffd478a74ae93ef67f0a8496ce8a7db5cb2b9c9b20b637efca2af3dc6b80",
+      "expanded_arguments": []
+    },
+    {
+      "id": 42,
+      "slug": "itunes",
+      "name": "iTunes系列解锁",
+      "record_ids": [
+        42
+      ],
+      "url": "https://reven.jsforbaby.workers.dev/reven/iTunes.sgmodule",
+      "status": "merged",
+      "contributed_lines": 1,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "5a01d695e1eed318bfcd843dbaaed45181c6f6e8e6a2c26401ada6a0ef3f5286",
+      "expanded_arguments": [
+        "Country",
+        "Enabled",
+        "Expires",
+        "Mock"
+      ]
+    },
+    {
+      "id": 44,
+      "slug": "iringo-weatherkit",
+      "name": "Apple天气增强工具箱",
+      "record_ids": [
+        44,
+        65
+      ],
+      "url": "https://github.com/NSRingo/WeatherKit/releases/download/v3.3.2/iRingo.WeatherKit.sgmodule",
+      "status": "merged",
+      "contributed_lines": 9,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "001df3e8c5a8a890d63bec76244fe312299e3b0ec47b02f7a812af1a694ba89e",
+      "expanded_arguments": [
+        "API.ColorfulClouds.Token",
+        "API.QWeather.Host",
+        "API.QWeather.Token",
+        "API.WAQI.Token",
+        "AirQuality.Calculate.Algorithm",
+        "AirQuality.Current.Pollutants.Provider",
+        "DataSets",
+        "LogLevel",
+        "NextHour.Provider",
+        "Storage",
+        "Weather.Provider",
+        "WeatherAlerts.Provider"
+      ]
+    },
+    {
+      "id": 45,
+      "slug": "node-link-check",
+      "name": "代理链路检测",
+      "record_ids": [
+        45
+      ],
+      "url": "https://raw.githubusercontent.com/I-am-R-E/Functional-Store-Hub/HEAD/NodeLinkCheck/Surge.sgmodule",
+      "status": "merged",
+      "contributed_lines": 2,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "83627b26e6af89a553e97a89d753b49b1f349a623e86381532982b0b54484229",
+      "expanded_arguments": []
+    },
+    {
+      "id": 46,
+      "slug": "cloudflare-warp",
+      "name": "WARP节点查询(检测)",
+      "record_ids": [
+        46,
+        57
+      ],
+      "url": "https://raw.githubusercontent.com/VirgilClyne/Cloudflare/HEAD/modules/Cloudflare.1.1.1.1.sgmodule",
+      "status": "merged",
+      "contributed_lines": 8,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "8f9903fed0a2ab45b6e3ce0b97ed046156b4c231744a27209e19b9cf132854b3",
+      "expanded_arguments": [
+        "icon",
+        "icon-color",
+        "title"
+      ]
+    },
+    {
+      "id": 47,
+      "slug": "node-detection-tool",
+      "name": "节点检测工具",
+      "record_ids": [
+        47
+      ],
+      "url": "dist/node-detection-tool.sgmodule",
+      "status": "merged",
+      "contributed_lines": 3,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": "local",
+      "source_sha256": "9655c5a6bc10f484f29462dc0b21583f06c5d9058d2c0a6e8a20d489f8cd81f3",
+      "expanded_arguments": []
+    },
+    {
+      "id": 49,
+      "slug": "google-cn",
+      "name": "Google重定向功能增强其它",
+      "record_ids": [
+        49
+      ],
+      "url": "https://raw.githubusercontent.com/Aoang/Surge/HEAD/output/Modules/google_cn.sgmodule",
+      "status": "merged",
+      "contributed_lines": 2,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "8ffa79398010489c00dba41399444a7ac25e1fbfc1f7bd6b3a35664fab83ca72",
+      "expanded_arguments": []
+    },
+    {
+      "id": 50,
+      "slug": "telegram-swiftgram",
+      "name": "Swiftgram功能增强其它",
+      "record_ids": [
+        50
+      ],
+      "url": "https://ddgksf2013.top/module/Redirect2Swift.sgmodule",
+      "status": "omitted",
+      "contributed_lines": 0,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "d624b4d83372837e328707da7d54962d4be9fa86373431278b1adc31d6701df3",
+      "reason": "同样接管 t.me 并跳转 sg://。原 Egern 设置指定 Turrit，统一保留 #4。"
+    },
+    {
+      "id": 52,
+      "slug": "google-captcha",
+      "name": "Google人机验证",
+      "record_ids": [
+        52,
+        53
+      ],
+      "url": "https://raw.githubusercontent.com/NobyDa/Script/HEAD/Surge/Module/GoogleCAPTCHA.sgmodule",
+      "status": "merged",
+      "contributed_lines": 1,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "2f7c66995a74e14c9e962b78b471419655baf342b0212b5aeb7b7eb253f58df1",
+      "expanded_arguments": [
+        "策略正则",
+        "脚本引擎"
+      ]
+    },
+    {
+      "id": 54,
+      "slug": "google-endless",
+      "name": "Google自动翻页其它",
+      "record_ids": [
+        54
+      ],
+      "url": "https://raw.githubusercontent.com/ifflagged/Romeo/HEAD/Modules/Surge/ddgksf2013/EndlessGoogle.sgmodule",
+      "status": "merged",
+      "contributed_lines": 1,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "5289bd88f2cb587a166bf46a02e46bc3b13e8eaf3edb1bb916a2b1b8a3e456c7",
+      "expanded_arguments": []
+    },
+    {
+      "id": 56,
+      "slug": "fileball",
+      "name": "Fileball网盘挂载其它",
+      "record_ids": [
+        56
+      ],
+      "url": "https://raw.githubusercontent.com/githubdulong/Script/HEAD/Surge/Fileball.sgmodule",
+      "status": "merged",
+      "contributed_lines": 1,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "d1c13857a34b00bf09327ddcb519b419964f2d7d00cf9bb845108b8113a1ab2c",
+      "expanded_arguments": []
+    },
+    {
+      "id": 58,
+      "slug": "qq-redirect",
+      "name": "QQ链接解锁",
+      "record_ids": [
+        58
+      ],
+      "url": "https://surgelab.wuyra.com/Module/QQ_Redirect.sgmodule",
+      "status": "merged",
+      "contributed_lines": 8,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "fc57f932e897e95affd4bcfc367b6a4b8bb206f6ea269de98b49b25c4b3219d4",
+      "expanded_arguments": []
+    },
+    {
+      "id": 59,
+      "slug": "wechat-enhance",
+      "name": "微信外部链接解锁",
+      "record_ids": [
+        59,
+        103,
+        104
+      ],
+      "url": "https://surgelab.wuyra.com/Module/WeChat_Enhance.sgmodule",
+      "status": "merged",
+      "contributed_lines": 167,
+      "omissions": [
+        {
+          "section": "Rule",
+          "reason": "earlier rule with same match",
+          "rule": "DOMAIN-SUFFIX,wxs.qq.com,DIRECT",
+          "selected": "DOMAIN-SUFFIX,wxs.qq.com,REJECT"
+        }
+      ],
+      "policy_mappings": {},
+      "script_renames": {
+        "美团小程序tap优化": "wechat-enhance 美团小程序tap优化"
+      },
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "1c00212e4805644c2afe09750432b9b85ea24fcd149a9a69f1346e6efc6ef5f4",
+      "expanded_arguments": [
+        "Proxy"
+      ]
+    },
+    {
+      "id": 60,
+      "slug": "appsdoor",
+      "name": "appsdoor.sgmodule",
+      "record_ids": [
+        60
+      ],
+      "url": "https://yfamilys.com/sgmodule/appsdoor.sgmodule",
+      "status": "merged",
+      "contributed_lines": 2,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "d67aaaacfe3b123a2b5634426a5e259226556e10021370e9f47b198c1fe5ed03",
+      "expanded_arguments": []
+    },
+    {
+      "id": 61,
+      "slug": "gpt-panel",
+      "name": "ChatGPT检测",
+      "record_ids": [
+        61
+      ],
+      "url": "https://yfamilys.com/sgmodule/gpt.sgmodule",
+      "status": "merged",
+      "contributed_lines": 2,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "b2adddbfb2908917dcebaa43ce902865e98ffc68e55dc70063d5d4fa86b34e37",
+      "expanded_arguments": []
+    },
+    {
+      "id": 62,
+      "slug": "media-panel",
+      "name": "media.sgmodule",
+      "record_ids": [
+        62
+      ],
+      "url": "https://yfamilys.com/sgmodule/media.sgmodule",
+      "status": "merged",
+      "contributed_lines": 2,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "d392709420dd1ea15d54d1eb0b3591f0121708688f4948ab9418cba2e23b5170",
+      "expanded_arguments": []
+    },
+    {
+      "id": 63,
+      "slug": "ip-api",
+      "name": "IP信息",
+      "record_ids": [
+        63
+      ],
+      "url": "https://yfamilys.com/sgmodule/ip-api.sgmodule",
+      "status": "merged",
+      "contributed_lines": 2,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "b076913324d0972d0fd070e67573fa7c1045f04ae28849a563e63a85281d3ea1",
+      "expanded_arguments": []
+    },
+    {
+      "id": 64,
+      "slug": "qx-preview",
+      "name": "预览qx一键导入资源",
+      "record_ids": [
+        64
+      ],
+      "url": "https://raw.githubusercontent.com/Repcz/Tool/HEAD/Surge/Module/Function/QX-resource-preview.sgmodule",
+      "status": "merged",
+      "contributed_lines": 1,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "a30258f5a97aad91d7682cb792912a18a1740a1e7b25e0e5f343a9b8f075c8f7",
+      "expanded_arguments": []
+    },
+    {
+      "id": 66,
+      "slug": "iringo-tv",
+      "name": " iRingo: 📺 TV app",
+      "record_ids": [
+        66
+      ],
+      "url": "https://github.com/NSRingo/TVKit/releases/download/v3.4.4/iRingo.TV.sgmodule",
+      "status": "merged",
+      "contributed_lines": 6,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "b55e17994449f80e03ada97482cfb5635f5b5d615eabbc3ca3cc4c57da2622f3",
+      "expanded_arguments": [
+        "LogLevel",
+        "ThirdParty",
+        "isWorkaroundSSLPinning"
+      ]
+    },
+    {
+      "id": 71,
+      "slug": "tiktok",
+      "name": "抖音",
+      "record_ids": [
+        71
+      ],
+      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Surge/module/split/partD/TikTok.sgmodule",
+      "status": "merged",
+      "contributed_lines": 2,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "b53df4378b5a526e2ae429ea96f8dc0e587faea0be89cff6b83da8325bf600c7",
+      "expanded_arguments": []
+    },
+    {
+      "id": 73,
+      "slug": "bodian",
+      "name": "波点音乐去广告",
+      "record_ids": [
+        73
+      ],
+      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/HEAD/Surge/module/split/partB/BoDianMusic.sgmodule",
+      "status": "merged",
+      "contributed_lines": 7,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "d1449661cc6aef1b1fc030befbf6721ab7d9cf0e738948496a8b8aed976ea46d",
+      "expanded_arguments": []
+    },
+    {
+      "id": 74,
+      "slug": "ciweimao",
+      "name": "刺猬猫去广告",
+      "record_ids": [
+        74
+      ],
+      "url": "https://raw.githubusercontent.com/QingRex/LoonKissSurge/refs/heads/main/Surge/Official/%E5%88%BA%E7%8C%AC%E7%8C%AB%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule",
+      "status": "merged",
+      "contributed_lines": 1,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "1f2804c3b1674179f3dcd4b4c893c4a2bcf6734038b9b77695af67daf5e3b55f",
+      "expanded_arguments": []
+    },
+    {
+      "id": 75,
+      "slug": "xiaomaoadblockpro",
+      "name": "XiaoMaoAdBlockPro.js",
+      "record_ids": [
+        75
+      ],
+      "url": "dist/xiaomaoadblockpro.sgmodule",
+      "status": "merged",
+      "contributed_lines": 1,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": "local",
+      "source_sha256": "21600c106a5d32d7ec96ae0307b8792f7a9d15d0651fecfa7274b2e0eb25a35b",
+      "expanded_arguments": []
+    },
+    {
+      "id": 77,
+      "slug": "ad-alliance",
+      "name": "快手联盟,优量汇,穿山甲「广告联盟」",
+      "record_ids": [
+        77
+      ],
+      "url": "https://github.com/fmz200/wool_scripts/raw/main/Surge/module/split/partK/AdAlliance.sgmodule",
+      "status": "merged",
+      "contributed_lines": 1,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "754a99c531770040b83852a2847e52f6ecc481d6b20d70293c67b54412dcb040",
+      "expanded_arguments": []
+    },
+    {
+      "id": 78,
+      "slug": "aihuishou",
+      "name": "爱回收",
+      "record_ids": [
+        78
+      ],
+      "url": "https://github.com/fmz200/wool_scripts/raw/main/Surge/module/split/partA/AiHuiShou.sgmodule",
+      "status": "merged",
+      "contributed_lines": 1,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "788b4de499bb318e81266f8d794ad31d6d07eb7120ce29f2dc0f10d18c4cdd44",
+      "expanded_arguments": []
+    },
+    {
+      "id": 79,
+      "slug": "affiliate-marketing",
+      "name": "广告联盟",
+      "record_ids": [
+        79
+      ],
+      "url": "https://github.com/fmz200/wool_scripts/raw/main/Surge/module/split/part!!/AffiliateMarketing.sgmodule",
+      "status": "merged",
+      "contributed_lines": 390,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "82b70d45d943b9f3432031ed338b2ce16b6f33f552f4cb0b14f2928da35842cc",
+      "expanded_arguments": []
+    },
+    {
+      "id": 80,
+      "slug": "chigua-clean",
+      "name": "Chigua_Clean.js",
+      "record_ids": [
+        80
+      ],
+      "url": "dist/chigua-clean.sgmodule",
+      "status": "merged",
+      "contributed_lines": 3,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": "local",
+      "source_sha256": "480391cddb86d7852ef77a460e7e04244cb68f8d05b024ef9c477485a185ffa8",
+      "expanded_arguments": []
+    },
+    {
+      "id": 81,
+      "slug": "rabbit-ip-check",
+      "name": "IP_Check.yaml",
+      "record_ids": [
+        81
+      ],
+      "url": "https://raw.githubusercontent.com/Rabbit-Spec/Surge/HEAD/Module/Panel/IP-Check/Moore/IP-Check.sgmodule",
+      "status": "merged",
+      "contributed_lines": 2,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "bd46366cd95197837b8f7220a1023f134077577e2698cf5065a11cafc16a53c4",
+      "expanded_arguments": []
+    },
+    {
+      "id": 83,
+      "slug": "fanqie-fmz",
+      "name": "番茄小说",
+      "record_ids": [
+        83
+      ],
+      "url": "https://github.com/fmz200/wool_scripts/raw/main/Surge/module/split/partF/FanQieNovel.sgmodule",
+      "status": "merged",
+      "contributed_lines": 34,
+      "omissions": [
+        {
+          "section": "Rule",
+          "reason": "earlier rule with same match",
+          "rule": "DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net,REJECT",
+          "selected": "DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net,DIRECT"
+        }
+      ],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "dde47749d081d4cf846dbe753e6f662b44257a802ab4075704e0f71e613b4ccb",
+      "expanded_arguments": []
+    },
+    {
+      "id": 84,
+      "slug": "aisi",
+      "name": "爱思助手",
+      "record_ids": [
+        84
+      ],
+      "url": "https://github.com/fmz200/wool_scripts/raw/main/Surge/module/split/partA/AiSiAssistant.sgmodule",
+      "status": "merged",
+      "contributed_lines": 1,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "049d979d4690c1312e24643e73f63f2ee82200a7de89bc0ea591d4b763ca0f4e",
+      "expanded_arguments": []
+    },
+    {
+      "id": 85,
+      "slug": "myblockads",
+      "name": "MyBlockAds",
+      "record_ids": [
+        85
+      ],
+      "url": "dist/myblockads.sgmodule",
+      "status": "merged",
+      "contributed_lines": 298,
+      "omissions": [
+        {
+          "section": "Rule",
+          "reason": "earlier rule with same match",
+          "rule": "DOMAIN,wup.imtt.qq.com,REJECT",
+          "selected": "DOMAIN,wup.imtt.qq.com,DIRECT"
+        },
+        {
+          "section": "Rule",
+          "reason": "earlier rule with same match",
+          "rule": "DOMAIN,dns.weixin.qq.com.cn,REJECT",
+          "selected": "DOMAIN,dns.weixin.qq.com.cn,DIRECT"
+        }
+      ],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": "local",
+      "source_sha256": "7ada11eb0a2e5b2ab36acb7853dc82fd1b2836d9b709785e3bda5adf5639db06",
+      "expanded_arguments": []
+    },
+    {
+      "id": 86,
+      "slug": "fanqie-yfamily",
+      "name": "番茄小说去广告",
+      "record_ids": [
+        86
+      ],
+      "url": "https://yfamilys.com/module/fanqie.module",
+      "status": "merged",
+      "contributed_lines": 16,
+      "omissions": [
+        {
+          "section": "Rule",
+          "reason": "earlier rule with same match",
+          "rule": "DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net,REJECT",
+          "selected": "DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net,DIRECT"
+        }
+      ],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "30e552ead51ad33f88612a29e99c6626d7f52589e833525a0dd3cfc3cd7ec614",
+      "expanded_arguments": []
+    },
+    {
+      "id": 88,
+      "slug": "tieba",
+      "name": "百度贴吧去广告墨鱼",
+      "record_ids": [
+        88
+      ],
+      "url": "https://raw.githubusercontent.com/app2smile/rules/HEAD/module/tieba.sgmodule",
+      "status": "merged",
+      "contributed_lines": 3,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "b20d792a1f4466e97103266942176d6db4579340ba201a4fa8db91da2adfda29",
+      "expanded_arguments": [
+        "per_filter_video"
+      ]
+    },
+    {
+      "id": 90,
+      "slug": "pornhub",
+      "name": "Pronhub去广告",
+      "record_ids": [
+        90
+      ],
+      "url": "dist/pornhub.sgmodule",
+      "status": "merged",
+      "contributed_lines": 2,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": "local",
+      "source_sha256": "fde326ab211ac2e4ed2f13eeda38144579f0766e52287c8341a61afd23888570",
+      "expanded_arguments": []
+    },
+    {
+      "id": 91,
+      "slug": "missav",
+      "name": "Missav去广告",
+      "record_ids": [
+        91
+      ],
+      "url": "https://raw.githubusercontent.com/shayangchinese/missav-adblock/HEAD/MissAV_AdBlock.sgmodule",
+      "status": "merged",
+      "contributed_lines": 46,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "96db619bb2defebbc648d6019de2aede695289209d95297c8f2c721ac3eed28c",
+      "expanded_arguments": []
+    },
+    {
+      "id": 93,
+      "slug": "startup-selected",
+      "name": "墨鱼开屏去广告2.0",
+      "record_ids": [
+        93
+      ],
+      "url": "https://raw.githubusercontent.com/Walvez/surge-startup-ads/main/dist/StartUpAds_Selected.sgmodule",
+      "status": "merged",
+      "contributed_lines": 514,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "a1946a5688350408f1354b460f20e50e3583fe3c6d523d52be83df8e69e2a591",
+      "expanded_arguments": [],
+      "converted_rewrites": 439
+    },
+    {
+      "id": 94,
+      "slug": "startup-ultra",
+      "name": "APP启动页去广告ultra+",
+      "record_ids": [
+        94
+      ],
+      "url": "https://yfamilys.com/module/adultraplus.sgmodule",
+      "status": "merged",
+      "contributed_lines": 2957,
+      "omissions": [
+        {
+          "section": "Script",
+          "reason": "保留在原 ultra+ 模块，完整叠加超过官方校验接口 524288 字节上限。",
+          "lines": 433
+        },
+        {
+          "section": "Map Local",
+          "reason": "保留在原 ultra+ 模块，完整叠加超过官方校验接口 524288 字节上限。",
+          "lines": 1349
+        },
+        {
+          "section": "Rule",
+          "reason": "earlier rule with same match",
+          "rule": "DOMAIN-SUFFIX,optimus-ads.amap.com,DIRECT",
+          "selected": "DOMAIN-SUFFIX,optimus-ads.amap.com,REJECT"
+        },
+        {
+          "section": "Rule",
+          "reason": "earlier rule with same match",
+          "rule": "DOMAIN,iadmusicmat.music.126.net,REJECT",
+          "selected": "DOMAIN,iadmusicmat.music.126.net,REJECT-NO-DROP"
+        },
+        {
+          "section": "Rule",
+          "reason": "earlier rule with same match",
+          "rule": "DOMAIN,iadmat.nosdn.127.net,REJECT",
+          "selected": "DOMAIN,iadmat.nosdn.127.net,REJECT-NO-DROP"
+        },
+        {
+          "section": "Rule",
+          "reason": "earlier rule with same match",
+          "rule": "DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net,REJECT",
+          "selected": "DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net,DIRECT"
+        },
+        {
+          "section": "MITM",
+          "reason": "credential-like hostname removed"
+        }
+      ],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "4812cebdf8481c3913513546544536ef94cf47808dcec61f23c8d53af5dc04c4",
+      "expanded_arguments": []
+    },
+    {
+      "id": 95,
+      "slug": "china-mobile-cloud-drive",
+      "name": "中国移动云盘去广告",
+      "record_ids": [
+        95
+      ],
+      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/HEAD/Surge/module/split/partZ/ChinaMobileCloudDrive.sgmodule",
+      "status": "merged",
+      "contributed_lines": 6,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "36dd57d6a836edcc6a5b66ca1a83b4cdd54802e47d61620a1379983768d5122d",
+      "expanded_arguments": []
+    },
+    {
+      "id": 96,
+      "slug": "zhihu",
+      "name": "知乎去广告",
+      "record_ids": [
+        96
+      ],
+      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/HEAD/Surge/module/split/partZ/Zhihu.sgmodule",
+      "status": "merged",
+      "contributed_lines": 34,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {
+        "知乎移除首页推广": "zhihu 知乎移除首页推广 (4)",
+        "知乎移除回答详情页推广": "zhihu 知乎移除回答详情页推广 (2)",
+        "知乎拦截服务器推送配置": "zhihu 知乎拦截服务器推送配置"
+      },
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "b4d16ac372cb4cb71c53a7dc7015ac45fdbe813eb009799626492e9c54c0ac1f",
+      "expanded_arguments": []
+    },
+    {
+      "id": 97,
+      "slug": "youku",
+      "name": "优酷视频去广告",
+      "record_ids": [
+        97
+      ],
+      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/HEAD/Surge/module/split/partY/Youku.sgmodule",
+      "status": "merged",
+      "contributed_lines": 7,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "84fc642447b8b9be28d7db02faefc8d238d22eb3bb14eecf2042583008708c33",
+      "expanded_arguments": []
+    },
+    {
+      "id": 98,
+      "slug": "xunlei",
+      "name": "迅雷去广告",
+      "record_ids": [
+        98
+      ],
+      "url": "https://raw.githubusercontent.com/zwjtano/kelee-loon-surge-modules/HEAD/modules/XunLei_remove_ads.sgmodule",
+      "status": "merged",
+      "contributed_lines": 4,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "32c59758516072ac8b882756072107267496cb97cfe9d740e493c0b4fbca525e",
+      "expanded_arguments": []
+    },
+    {
+      "id": 99,
+      "slug": "xiaohongshu",
+      "name": "小红书去广告",
+      "record_ids": [
+        99
+      ],
+      "url": "https://raw.githubusercontent.com/ifflagged/Romeo/main/Modules/Surge/ddgksf2013/XiaoHongShuAds.sgmodule",
+      "status": "merged",
+      "contributed_lines": 25,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {
+        "redbook.ads": "xiaohongshu redbook.ads (15)"
+      },
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "7f73e50489c49f9e418f005345ef0f928a40b5f880d551ea665ec82c183af970",
+      "expanded_arguments": []
+    },
+    {
+      "id": 100,
+      "slug": "xiaoheihe",
+      "name": "小黑盒去广告",
+      "record_ids": [
+        100
+      ],
+      "url": "https://surgelab.wuyra.com/Module/XiaoHeiHe_remove_ads.sgmodule",
+      "status": "merged",
+      "contributed_lines": 2,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "09ecb005476241a2c5684831d62860a5134a66aa0737b09c22e78e4f514d177b",
+      "expanded_arguments": []
+    },
+    {
+      "id": 101,
+      "slug": "flea-market",
+      "name": "闲鱼去广告",
+      "record_ids": [
+        101
+      ],
+      "url": "https://surgelab.wuyra.com/Module/FleaMarket_remove_ads.sgmodule",
+      "status": "merged",
+      "contributed_lines": 22,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "0d19f149b3091618dc5807eef2c6a8e526243a755522c255ae3d6fab06346edb",
+      "expanded_arguments": []
+    },
+    {
+      "id": 102,
+      "slug": "hk-douyin",
+      "name": "香港抖音去广告",
+      "record_ids": [
+        102
+      ],
+      "url": "https://raw.githubusercontent.com/zwjtano/kelee-loon-surge-modules/HEAD/modules/HKDouYin_remove_ads.sgmodule",
+      "status": "merged",
+      "contributed_lines": 15,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "089d4e33af7d71cb6cc8669783f9aad6bc1334e552f36170deec653d39e34e5e",
+      "expanded_arguments": []
+    },
+    {
+      "id": 105,
+      "slug": "mailmaster",
+      "name": "网易邮箱大师去广告",
+      "record_ids": [
+        105
+      ],
+      "url": "https://raw.githubusercontent.com/zwjtano/kelee-loon-surge-modules/HEAD/modules/MailMaster_remove_ads.sgmodule",
+      "status": "merged",
+      "contributed_lines": 7,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "a22e835ca1e49b2499b76a8e47eed4c7d2b57f2161eeb0903dad6681876a2230",
+      "expanded_arguments": []
+    },
+    {
+      "id": 106,
+      "slug": "tencent-docs",
+      "name": "腾讯文档去广告",
+      "record_ids": [
+        106
+      ],
+      "url": "https://raw.githubusercontent.com/zwjtano/kelee-loon-surge-modules/HEAD/modules/TXDocs_remove_ads.sgmodule",
+      "status": "merged",
+      "contributed_lines": 2,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "0a6d383e3baa99a66be9cee7e2abb46368921083d3f2042cd322c53c3de696c5",
+      "expanded_arguments": []
+    },
+    {
+      "id": 107,
+      "slug": "tencent-video",
+      "name": "腾讯视频去广告",
+      "record_ids": [
+        107
+      ],
+      "url": "https://raw.githubusercontent.com/hotkids/Rules/HEAD/Surge/Module/TencentVideo.sgmodule",
+      "status": "merged",
+      "contributed_lines": 7,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "d06d3d6cc2272430255607813384f80127047e06069ba99dcd96fec5f7b5e6a3",
+      "expanded_arguments": []
+    },
+    {
+      "id": 108,
+      "slug": "taobao",
+      "name": "淘宝去广告",
+      "record_ids": [
+        108
+      ],
+      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/HEAD/Surge/module/split/partT/Taobao.sgmodule",
+      "status": "merged",
+      "contributed_lines": 11,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {
+        "淘宝": "taobao 淘宝"
+      },
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "71b11aea4b62ca54ae3fbf232d7292daaba6c4e1d8a9723ef50c747831516f0d",
+      "expanded_arguments": []
+    },
+    {
+      "id": 109,
+      "slug": "sevencat",
+      "name": "七猫小说去广告",
+      "record_ids": [
+        109
+      ],
+      "url": "https://raw.githubusercontent.com/zwjtano/kelee-loon-surge-modules/HEAD/modules/SevenCat_remove_ads.sgmodule",
+      "status": "merged",
+      "contributed_lines": 16,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "9da0ad593d8ffadcfc85586d9d28e918d28c6c1da0394f653b54ea9eb0c01183",
+      "expanded_arguments": []
+    },
+    {
+      "id": 110,
+      "slug": "qidian",
+      "name": "起点读书去广告",
+      "record_ids": [
+        110
+      ],
+      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/HEAD/Surge/module/split/partQ/QiDianReading.sgmodule",
+      "status": "merged",
+      "contributed_lines": 7,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "20b06d1f352ef691434c6b01c47c4d8520d6f7a74f63d63d162c3645a212b360",
+      "expanded_arguments": []
+    },
+    {
+      "id": 111,
+      "slug": "pinduoduo",
+      "name": "拼多多去广告",
+      "record_ids": [
+        111
+      ],
+      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/HEAD/Surge/module/split/partP/Pinduoduo.sgmodule",
+      "status": "merged",
+      "contributed_lines": 3,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "6f6fd5069ac23d0a14714a404bb8fd25ca9e72b91db29554778d071631eddb24",
+      "expanded_arguments": []
+    },
+    {
+      "id": 112,
+      "slug": "moegirl",
+      "name": "萌娘百科去广告",
+      "record_ids": [
+        112
+      ],
+      "url": "https://raw.githubusercontent.com/zwjtano/kelee-loon-surge-modules/HEAD/modules/MoeGirlWiki_remove_ads.sgmodule",
+      "status": "merged",
+      "contributed_lines": 3,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "f4c6f50c9210ad2803919333bc1cec39d8cfd33e2b4ec9ab74c579625c58e289",
+      "expanded_arguments": []
+    },
+    {
+      "id": 113,
+      "slug": "mangotv",
+      "name": "芒果TV去广告",
+      "record_ids": [
+        113
+      ],
+      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/HEAD/Surge/module/split/partM/MangoTV.sgmodule",
+      "status": "merged",
+      "contributed_lines": 13,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {
+        "芒果TV播放详情页": "mangotv 芒果TV播放详情页"
+      },
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "82efc16dacdedbe3e5c55a448198c7edc635e1d12b965815bf9d5abed896044c",
+      "expanded_arguments": []
+    },
+    {
+      "id": 114,
+      "slug": "coolapk",
+      "name": "酷安去广告",
+      "record_ids": [
+        114
+      ],
+      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/HEAD/Surge/module/split/partK/Coolapk.sgmodule",
+      "status": "merged",
+      "contributed_lines": 4,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {
+        "酷安": "coolapk 酷安 (2)"
+      },
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "6c479aab344387935f70e2f2bd0dc1d97a9f38ecf61a78d6b097c16e588e6ebd",
+      "expanded_arguments": []
+    },
+    {
+      "id": 115,
+      "slug": "quark-scanning",
+      "name": "夸克扫描王去广告",
+      "record_ids": [
+        115
+      ],
+      "url": "https://raw.githubusercontent.com/zwjtano/kelee-loon-surge-modules/HEAD/modules/QuarkScanking_remove_ads.sgmodule",
+      "status": "merged",
+      "contributed_lines": 146,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "520cffd457a84f6234d6e31bdd8792c4fddc9dac079b3ea680d64069a95feeb7",
+      "expanded_arguments": []
+    },
+    {
+      "id": 116,
+      "slug": "quark",
+      "name": "夸克去广告",
+      "record_ids": [
+        116
+      ],
+      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/HEAD/Surge/module/split/partK/Quark.sgmodule",
+      "status": "merged",
+      "contributed_lines": 1,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "b9f2b23a3dc92870009f7160b2ebf9173a277ed43ec50c5e720bd8569bae3a30",
+      "expanded_arguments": []
+    },
+    {
+      "id": 117,
+      "slug": "kuaishou",
+      "name": "快手去广告",
+      "record_ids": [
+        117
+      ],
+      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/HEAD/Surge/module/split/partK/Kuaishou.sgmodule",
+      "status": "merged",
+      "contributed_lines": 7,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "e69150510fa17769eb6b44ba7fb75458c2a47cf00fc4f6fd341fc1e1603a99da",
+      "expanded_arguments": []
+    },
+    {
+      "id": 118,
+      "slug": "kuaikan",
+      "name": "快看漫画去广告",
+      "record_ids": [
+        118
+      ],
+      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/HEAD/Surge/module/split/partK/KuaiKan.sgmodule",
+      "status": "merged",
+      "contributed_lines": 2,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "3dc267bdcdb572f43bde7538e1ab5cfb627f81dffe739942e43084021263c295",
+      "expanded_arguments": []
+    },
+    {
+      "id": 119,
+      "slug": "kelee-filter",
+      "name": "可莉广告过滤器",
+      "record_ids": [
+        119
+      ],
+      "url": "https://raw.githubusercontent.com/zwjtano/kelee-loon-surge-modules/HEAD/modules/Remove_ads_by_keli.sgmodule",
+      "status": "merged",
+      "contributed_lines": 91,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "04ece0ab8ce0403181cabb72d8aba3dd8b7a8dde699e46654188e78b7c509c9e",
+      "expanded_arguments": []
+    },
+    {
+      "id": 120,
+      "slug": "jd",
+      "name": "京东去广告",
+      "record_ids": [
+        120
+      ],
+      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/HEAD/Surge/module/split/partJ/JD.com.sgmodule",
+      "status": "merged",
+      "contributed_lines": 2,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "dd6a4157d2c9c85cc41e9c58ad9a8d533c026e1fbc4e21f9f16889a99f9e6bd8",
+      "expanded_arguments": []
+    },
+    {
+      "id": 121,
+      "slug": "amap",
+      "name": "高德地图去广告",
+      "record_ids": [
+        121
+      ],
+      "url": "https://raw.githubusercontent.com/kokoryh/Script/HEAD/Surge/module/amap.sgmodule",
+      "status": "merged",
+      "contributed_lines": 8,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "046c9738375deef5158fa026be670221c608485599fc60fdce7ac567500d2df1",
+      "expanded_arguments": []
+    },
+    {
+      "id": 122,
+      "slug": "dragonread",
+      "name": "番茄小说去广告",
+      "record_ids": [
+        122
+      ],
+      "url": "https://raw.githubusercontent.com/zwjtano/kelee-loon-surge-modules/HEAD/modules/DragonRead_remove_ads.sgmodule",
+      "status": "merged",
+      "contributed_lines": 29,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "51f4900b87fc666cb2db9fa9452388a9a4e93c4b25a537455bed2e71e660aedd",
+      "expanded_arguments": []
+    },
+    {
+      "id": 123,
+      "slug": "bilibili",
+      "name": "哔哩哔哩去广告",
+      "record_ids": [
+        123
+      ],
+      "url": "https://github.com/Biliverse/ADBlock/releases/download/v0.7.5/BiliBili.ADBlock.sgmodule",
+      "status": "merged",
+      "contributed_lines": 26,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {
+        "📺 BiliBili.ADBlock.response.json": "bilibili 📺 BiliBili.ADBlock.response.json"
+      },
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "fd99a40673a9f7a02f16ae9ae754a8f88a31c863dbf5d825b4e0ef2818109d68",
+      "expanded_arguments": [
+        "DM.Airborne",
+        "DM.Colorful",
+        "DM.Command",
+        "Dynamic.AdCard",
+        "Dynamic.HotTopics",
+        "Dynamic.MostVisited",
+        "Dynamic.MostVisitedLiveOnly",
+        "Dynamic.PersonalAdCard",
+        "Feed.AD",
+        "Feed.Activity",
+        "Feed.BlockUpLiveList",
+        "Feed.Story",
+        "Feed.StoryCommercial",
+        "Feed.Vertical",
+        "LogLevel",
+        "PGC.AD",
+        "Privacy.BlockBiliCommercial",
+        "Privacy.BlockThirdParty",
+        "Privacy.Strict",
+        "Privacy.Tracking",
+        "Reply.AD",
+        "Reply.CommercialLinks",
+        "Reply.SubjectDescriptionCommercial",
+        "Search.AD",
+        "Search.HotSearch",
+        "Search.Tracking",
+        "Splash",
+        "Storage",
+        "View.AD",
+        "Xlive.AD",
+        "Xlive.RemovePreloadTracking",
+        "Xlive.RemoveTrackingCallbacks"
+      ]
+    },
+    {
+      "id": 124,
+      "slug": "baidu-search",
+      "name": "百度网页去广告",
+      "record_ids": [
+        124
+      ],
+      "url": "https://raw.githubusercontent.com/zwjtano/kelee-loon-surge-modules/HEAD/modules/BaiduSearchWebpage_remove_ads.sgmodule",
+      "status": "merged",
+      "contributed_lines": 1,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "7968676117717667c05b52d380b5f563ebf2f6cb53af95c1443c417bb695b0eb",
+      "expanded_arguments": []
+    },
+    {
+      "id": 125,
+      "slug": "baidu-netdisk",
+      "name": "百度网盘去广告",
+      "record_ids": [
+        125
+      ],
+      "url": "https://raw.githubusercontent.com/Imyukehan/surge-adblock/HEAD/modules/BaiduNetdisk.sgmodule",
+      "status": "merged",
+      "contributed_lines": 2,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "f1e1ccdaf388c3ac250f920641309407ff7d7974839472d32fd916a29d167fd0",
+      "expanded_arguments": []
+    },
+    {
+      "id": 126,
+      "slug": "baidu-maps",
+      "name": "百度地图去广告",
+      "record_ids": [
+        126
+      ],
+      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/HEAD/Surge/module/split/partB/BaiduMaps.sgmodule",
+      "status": "merged",
+      "contributed_lines": 5,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "3b46f10a10192d1e3983a5d798a679aede6077f2a159b8703ef932f8c450b92d",
+      "expanded_arguments": []
+    },
+    {
+      "id": 127,
+      "slug": "tubemax",
+      "name": "TubeMax去广告",
+      "record_ids": [
+        127
+      ],
+      "url": "https://raw.githubusercontent.com/zwjtano/kelee-loon-surge-modules/HEAD/modules/TubeMax_remove_ads.sgmodule",
+      "status": "merged",
+      "contributed_lines": 1,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "c16eac56b83018d7c839152a68280861957457cfb1302dec5847c61a4200952b",
+      "expanded_arguments": []
+    },
+    {
+      "id": 128,
+      "slug": "reddit",
+      "name": "Reddit去广告",
+      "record_ids": [
+        128
+      ],
+      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/HEAD/Surge/module/split/partR/Reddit.sgmodule",
+      "status": "merged",
+      "contributed_lines": 1,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "3b9db336b92bf0dc47b9941e7a7138adf46fc74ad3c195a4e8ba416068895323",
+      "expanded_arguments": []
+    },
+    {
+      "id": 129,
+      "slug": "qqmusic",
+      "name": "QQ音乐去广告",
+      "record_ids": [
+        129
+      ],
+      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/HEAD/Surge/module/split/partQ/QQMusic.sgmodule",
+      "status": "merged",
+      "contributed_lines": 7,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "16f0dadcb7c94ccc89f7975ee8a15b22bda1cbba9d10daacfeb816d000225e1c",
+      "expanded_arguments": []
+    },
+    {
+      "id": 130,
+      "slug": "snow-camera",
+      "name": "B612咔叽去广告",
+      "record_ids": [
+        130
+      ],
+      "url": "https://raw.githubusercontent.com/zwjtano/kelee-loon-surge-modules/HEAD/modules/SnowCamera_remove_ads.sgmodule",
+      "status": "merged",
+      "contributed_lines": 3,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "06120f6f7e7547e3227923d73b6d692c1cecfc53c0debc0f35605c6ce39c8f88",
+      "expanded_arguments": []
+    },
+    {
+      "id": 131,
+      "slug": "railway12306",
+      "name": "12306去广告",
+      "record_ids": [
+        131
+      ],
+      "url": "https://raw.githubusercontent.com/Imyukehan/surge-adblock/HEAD/modules/Railway12306.sgmodule",
+      "status": "merged",
+      "contributed_lines": 1,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "7f2fd08581113ae5f8ba32d20a0c9a3d015e85b6c52e50f1162a5017ca7903ea",
+      "expanded_arguments": []
+    },
+    {
+      "id": 132,
+      "slug": "123-network-disk",
+      "name": "123云盘去广告",
+      "record_ids": [
+        132
+      ],
+      "url": "https://raw.githubusercontent.com/zwjtano/kelee-loon-surge-modules/HEAD/modules/123NetWorkDisk_remove_ads.sgmodule",
+      "status": "merged",
+      "contributed_lines": 1,
+      "omissions": [],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "15a54e1a42ef438683fe68f6485c48d6f505492cf279ca6e8e4a90ee99732bbb",
+      "expanded_arguments": []
+    },
+    {
+      "id": 133,
+      "slug": "block-advertisers",
+      "name": "广告平台拦截器(其它)",
+      "record_ids": [
+        133
+      ],
+      "url": "https://surgelab.wuyra.com/Module/BlockAdvertisers.sgmodule",
+      "status": "merged",
+      "contributed_lines": 173,
+      "omissions": [
+        {
+          "section": "Rule",
+          "reason": "earlier rule with same match",
+          "rule": "DOMAIN,wup.imtt.qq.com,REJECT",
+          "selected": "DOMAIN,wup.imtt.qq.com,DIRECT"
+        }
+      ],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "361edb3217769025e17f396118fce1480d936692b0afa240880b064625111ff4",
+      "expanded_arguments": []
+    },
+    {
+      "id": 134,
+      "slug": "block-httpdns",
+      "name": "HTTPS拦截器(其它)",
+      "record_ids": [
+        134
+      ],
+      "url": "https://surgelab.wuyra.com/Module/Block_HTTPDNS.sgmodule",
+      "status": "merged",
+      "contributed_lines": 164,
+      "omissions": [
+        {
+          "section": "Rule",
+          "reason": "earlier rule with same match",
+          "rule": "DOMAIN,httpdns.music.163.com,REJECT",
+          "selected": "DOMAIN,httpdns.music.163.com,REJECT-NO-DROP"
+        },
+        {
+          "section": "Rule",
+          "reason": "earlier rule with same match",
+          "rule": "DOMAIN,httpdns.n.netease.com,REJECT",
+          "selected": "DOMAIN,httpdns.n.netease.com,REJECT-NO-DROP"
+        }
+      ],
+      "policy_mappings": {},
+      "script_renames": {},
+      "panel_renames": {},
+      "fetch": 200,
+      "source_sha256": "04ccbf641a512daf5bda4adf41a9d09347d2d10e15a905eab77d2d06c6ab0dd6",
+      "expanded_arguments": []
+    }
+  ],
+  "official": {
+    "version": "6012000",
+    "valid": true,
+    "official_syntax_errors": 0
+  }
+}

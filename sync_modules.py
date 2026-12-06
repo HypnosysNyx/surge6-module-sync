@@ -303,7 +303,7 @@ def verify(sources, dist):
     manifest = json.loads((dist / "manifest.json").read_text(encoding="utf-8"))
     rows = {row["id"]: row for row in manifest["modules"]}
     expected = {s["slug"] + ".sgmodule" for s in sources if s["enabled"]}
-    if set(rows) != {s["id"] for s in sources} or {p.name for p in dist.glob("*.sgmodule")} != expected:
+    if set(rows) != {s["id"] for s in sources} or {p.name for p in dist.glob("*.sgmodule") if p.name != "all-in-one.sgmodule"} != expected:
         raise Invalid("manifest-or-file-set-mismatch")
     sections = set()
     for source in sources:

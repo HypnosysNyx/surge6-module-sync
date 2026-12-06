@@ -1,5 +1,7 @@
 # Surge 6 模块同步
 
+[安装 Sky 4.89 全量聚合模块](https://raw.githubusercontent.com/HypnosysNyx/surge6-module-sync/main/dist/all-in-one.sgmodule)
+
 从 `sources.json` 拉取公开 QX 重写和 Loon 插件，再用固定版本的 Script-Hub 转为
 Surge 6 静态模块。需要 Linux、Python 3.10 或更新版、Node.js 20 或更新版。运行无需
 pip、npm、Script-Hub 服务或上一轮缓存。
@@ -9,7 +11,9 @@ pip、npm、Script-Hub 服务或上一轮缓存。
 ```sh
 cd ~/Documents/surge6-module-sync
 python3 sync_modules.py
+python3 build_bundle.py
 python3 sync_modules.py --verify
+python3 build_bundle.py --verify
 ```
 
 生成的 `dist/*.sgmodule` 可作为 Surge 本地模块导入，或放到静态 HTTPS 站点后按 URL
@@ -29,6 +33,22 @@ SURGE_SYNC_ISOLATE_NETWORK=1 python3 sync_modules.py
 
 `arguments` 保存原模块的参数。需要映射规则策略时，`policy_argument` 指定对应参数名，
 编译器检查策略已应用到输出。DNS 防泄露模块的策略值应对应 Surge 主配置里的既有策略组。
+
+## 聚合清单
+
+在 `bundle_sources.json` 用 `enabled` 开关管理来源，原生模块填 HTTPS URL，自建模块填
+`dist/` 路径。`arguments` 覆盖上游默认值，`policy_map` 对齐主配置策略，`record_ids` 保留
+迁移记录编号。策略名新增时，同步更新 `bundle_policies.json`。列表顺序决定同一匹配规则的优先级。
+构建失败时，上次通过验证的总模块仍可用。`dist/bundle-manifest.json` 记录来源、实际跳过的
+内容、策略映射、各段行数、脚本 HTTP 状态和模块 SHA-256。
+
+`python3 build_bundle.py --profile "$PROFILE"` 可针对本机主配置复验。脚本在内存里替换
+订阅 URL、Wi-Fi 名称并去掉注释，随后验证主配置与叠加结果。Actions 使用含映射策略的
+最小配置，每次发布前都向 Surge 官方解析器提交完整叠加结果。
+
+Turrit 统一处理 Telegram 链接。GitHub 镜像、旧彩云死脚本和小红书来源替换见聚合清单。
+APP 启动页去广告 ultra+ 的 Script 和 Map Local 留在原入口，其他段并入总包。
+Surge 官方校验服务的请求上限为 524,288 字节。
 
 ## GitHub Actions
 

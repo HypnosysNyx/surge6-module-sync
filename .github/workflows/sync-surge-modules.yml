@@ -28,13 +28,18 @@ jobs:
       - name: Fetch, compile and verify
         run: |
           python3 sync_modules.py
+          python3 build_bundle.py
           python3 sync_modules.py --verify
+          python3 build_bundle.py --verify
+          git ls-files -z --cached --others --exclude-standard | xargs -0 python3 build_bundle.py --scan
       - name: Save failed run manifest
         if: failure()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: failed-sync-manifest
-          path: dist/manifest.json
+          path: |
+            dist/manifest.json
+            dist/bundle-manifest.json
           if-no-files-found: ignore
       - name: Commit validated modules
         run: |
