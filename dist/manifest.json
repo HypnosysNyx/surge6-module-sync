@@ -1,0 +1,183 @@
+{
+  "schema": 1,
+  "synced_at": "2026-12-06T17:45:12Z",
+  "counts": {
+    "ok": 11,
+    "failed": 0,
+    "disabled": 0
+  },
+  "modules": [
+    {
+      "id": 1,
+      "file": "xiaomaobaiducloud.sgmodule",
+      "upstream_url": "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoBaiDuCloud.js",
+      "sha256": "83f0f400b21a487fb7a8ae98025c963623b0f594c2542ee7ed0b9180df6db82c",
+      "synced_at": "2026-12-06T17:45:12Z",
+      "status": "ok",
+      "sections": [
+        "Map Local",
+        "Script",
+        "MITM"
+      ],
+      "http_status": 200,
+      "final_url": "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoBaiDuCloud.js",
+      "source_sha256": "387535ee20cce8216da60beaefa1ad239d60979846ff21ec59e9879d69881334"
+    },
+    {
+      "id": 2,
+      "file": "bdcloud.sgmodule",
+      "upstream_url": "https://raw.githubusercontent.com/chxm1023/Rewrite/main/bdcloud.js",
+      "sha256": "dd85335c69d66c0cc7ef665a74383d5c1ac43a5c14384d46e4e9e56ddab542ae",
+      "synced_at": "2026-12-06T17:45:12Z",
+      "status": "ok",
+      "sections": [
+        "Script",
+        "MITM"
+      ],
+      "http_status": 200,
+      "final_url": "https://raw.githubusercontent.com/chxm1023/Rewrite/main/bdcloud.js",
+      "source_sha256": "0dca14782f45fef21bd1ceb07ba6e5f7a37db1c56ba75da27053dd13945d4413"
+    },
+    {
+      "id": 3,
+      "file": "webpage.sgmodule",
+      "upstream_url": "https://rucu6.pages.dev/Plugins/webpage.lpx",
+      "sha256": "61fb563052f0db8e1991a57bc2924ff5e451e477e377c0eaaa8dd17650c99abb",
+      "synced_at": "2026-12-06T17:45:12Z",
+      "status": "ok",
+      "sections": [
+        "URL Rewrite",
+        "Header Rewrite",
+        "Map Local",
+        "Script",
+        "MITM"
+      ],
+      "http_status": 200,
+      "final_url": "https://rucu6.pages.dev/Plugins/webpage.lpx",
+      "source_sha256": "b7533a46b061da34d34554b0b1425a3fb6606b1330f07015574d5387c5a5ec29"
+    },
+    {
+      "id": 13,
+      "file": "prevent-dns-leaks.sgmodule",
+      "upstream_url": "https://kelee.one/Tool/Loon/Lpx/Prevent_DNS_Leaks.lpx",
+      "sha256": "b8d8f5d80525bc9a5bb3640fa7a8e5e3594fd80ae6cacf08308a4ef92798588f",
+      "synced_at": "2026-12-06T17:45:12Z",
+      "status": "ok",
+      "sections": [
+        "Rule"
+      ],
+      "http_status": 200,
+      "final_url": "https://kelee.one/Tool/Loon/Lpx/Prevent_DNS_Leaks.lpx",
+      "source_sha256": "63e40fe056e9c53cd729d9dab0f51663f84b286bac8b61f19ae13461d59bc643"
+    },
+    {
+      "id": 15,
+      "file": "jjhl.sgmodule",
+      "upstream_url": "https://raw.githubusercontent.com/chxm1023/Rewrite/main/jjhl.js",
+      "sha256": "2bcba67e8535a5bd862a2068e2c70ae4655c88f1780bd414b2ccc07e1f080c12",
+      "synced_at": "2026-12-06T17:45:12Z",
+      "status": "ok",
+      "sections": [
+        "Script",
+        "MITM"
+      ],
+      "http_status": 200,
+      "final_url": "https://raw.githubusercontent.com/chxm1023/Rewrite/main/jjhl.js",
+      "source_sha256": "be754ac4a8379ade35e5dd55703fa2ee7584e72c7f9f5eccfc57d06a11848a75"
+    },
+    {
+      "id": 38,
+      "file": "colorweather.sgmodule",
+      "upstream_url": "https://yfamilys.com/plugin/colorweather.plugin",
+      "sha256": "fcfb10d4c51a0cd0a51771b0e91b93f1c4191ce6145c8dca9a50d549f702e54c",
+      "synced_at": "2026-12-06T17:45:12Z",
+      "status": "ok",
+      "sections": [
+        "URL Rewrite",
+        "Script",
+        "MITM"
+      ],
+      "http_status": 200,
+      "final_url": "https://yfamilys.com/plugin/colorweather.plugin",
+      "source_sha256": "9a6dc9918f3d137a11b9bb0c7e5c78c6c7e800afd680599d23a85bf6cbc737ed"
+    },
+    {
+      "id": 47,
+      "file": "node-detection-tool.sgmodule",
+      "upstream_url": "https://kelee.one/Tool/Loon/Lpx/Node_detection_tool.lpx",
+      "sha256": "9655c5a6bc10f484f29462dc0b21583f06c5d9058d2c0a6e8a20d489f8cd81f3",
+      "synced_at": "2026-12-06T17:45:12Z",
+      "status": "ok",
+      "sections": [
+        "Script"
+      ],
+      "http_status": 200,
+      "final_url": "https://kelee.one/Tool/Loon/Lpx/Node_detection_tool.lpx",
+      "source_sha256": "517f05b0bc57f3376d0d78d916cea84c0dfb4f3411e2cef9b114f6540ce154d7"
+    },
+    {
+      "id": 75,
+      "file": "xiaomaoadblockpro.sgmodule",
+      "upstream_url": "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoAdBlockPro.js",
+      "sha256": "21600c106a5d32d7ec96ae0307b8792f7a9d15d0651fecfa7274b2e0eb25a35b",
+      "synced_at": "2026-12-06T17:45:12Z",
+      "status": "ok",
+      "sections": [
+        "Script",
+        "MITM"
+      ],
+      "http_status": 200,
+      "final_url": "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoAdBlockPro.js",
+      "source_sha256": "c53d35eafa57d966d8db4b2681f0c212822d9e0c060eadd3eee2ac64c57f1c41"
+    },
+    {
+      "id": 80,
+      "file": "chigua-clean.sgmodule",
+      "upstream_url": "https://raw.githubusercontent.com/Yuheng0101/X/main/Scripts/Chigua/Chigua_Clean.js",
+      "sha256": "480391cddb86d7852ef77a460e7e04244cb68f8d05b024ef9c477485a185ffa8",
+      "synced_at": "2026-12-06T17:45:12Z",
+      "status": "ok",
+      "sections": [
+        "Script",
+        "MITM"
+      ],
+      "http_status": 200,
+      "final_url": "https://raw.githubusercontent.com/Yuheng0101/X/main/Scripts/Chigua/Chigua_Clean.js",
+      "source_sha256": "e41bc0703c1584cd498b9068237eafb1cbd49f7772c1fe115bf5320e7e381927"
+    },
+    {
+      "id": 85,
+      "file": "myblockads.sgmodule",
+      "upstream_url": "https://rucu6.pages.dev/Plugins/myblockads.lpx",
+      "sha256": "7ada11eb0a2e5b2ab36acb7853dc82fd1b2836d9b709785e3bda5adf5639db06",
+      "synced_at": "2026-12-06T17:45:12Z",
+      "status": "ok",
+      "sections": [
+        "Rule",
+        "Body Rewrite",
+        "Map Local",
+        "Script",
+        "MITM"
+      ],
+      "http_status": 200,
+      "final_url": "https://rucu6.pages.dev/Plugins/myblockads.lpx",
+      "source_sha256": "d130e6e8f7084a73d94e9e29b8cc9adf0fece241445521d9cf117bd5558a4a5f"
+    },
+    {
+      "id": 90,
+      "file": "pornhub.sgmodule",
+      "upstream_url": "https://raw.githubusercontent.com/ddgksf2013/Scripts/master/pornhub.js",
+      "sha256": "fde326ab211ac2e4ed2f13eeda38144579f0766e52287c8341a61afd23888570",
+      "synced_at": "2026-12-06T17:45:12Z",
+      "status": "ok",
+      "sections": [
+        "Map Local",
+        "Script",
+        "MITM"
+      ],
+      "http_status": 200,
+      "final_url": "https://raw.githubusercontent.com/ddgksf2013/Scripts/master/pornhub.js",
+      "source_sha256": "f414cdd02f1645953109c050c967891e7e34bada6ae45075d8c9cc1746ffa10b"
+    }
+  ]
+}

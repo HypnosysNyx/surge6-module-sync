@@ -1,0 +1,67 @@
+#!name=RuCu6 网页去广告
+#!desc=上游 https://rucu6.pages.dev/Plugins/webpage.lpx · 同步 2026-12-06 UTC · 移除网页广告。
+#!author=RuCu6[https://github.com/RuCu6]
+#!icon=https://rucu6.pages.dev/Icons/app/webpage.png
+#!date=2026-11-28 23:13
+#!loon_version=3.5.1(978)
+
+[URL Rewrite]
+(?i)^https?:\/\/(www\.)?(?:g|google)\.cn https://www.google.com 302
+(?i)^https?:\/\/translate\.google\.cn https://translate.google.com 302
+(?i)^https:\/\/exhentai\.org https://e-hentai.org 307
+(?i)^(https:\/\/cn\.pornhub\.com\/view_video\.php\?(?:[^#?&]+&)*viewkey=[^&]+)&.*$ $1 302
+(?i)^https:\/\/www\.pornhub\.com\/ https://cn.pornhub.com/ 302
+
+[Header Rewrite]
+http-request (?i)https:\/\/(rule\.)?kelee\.one\/ header-del "user-agent"
+http-request (?i)https:\/\/(rule\.)?kelee\.one\/ header-add "user-agent" "Loon/786 CFNetwork/1568.200.51 Darwin/24.1.0"
+http-response (?i)https:\/\/(rule\.)?kelee\.one\/ header-add "content-disposition" "inline"
+http-response (?i)https:\/\/(rule\.)?kelee\.one\/ header-del "content-type"
+http-response (?i)https:\/\/(rule\.)?kelee\.one\/ header-add "content-type" "text/plain; charset=utf-8"
+
+[Map Local]
+(?i)^https:\/\/asserts\.avple\.tv\/file\/avple-images\/ad\.js data-type=text data="" status-code=404
+
+(?i)^https:\/\/cn\.pornhub\.com\/\?(?:[^#?&]+&)*utm data-type=text data="" status-code=404
+
+(?i)^https:\/\/cn\.pornhub\.com\/(?:interstitial|_xa\/ads) data-type=text data="{}" status-code=200 header="Content-Type:application/json"
+
+(?i)^https:\/\/www\.pornhub\.com\/\?(?:[^#?&]+&)*utm data-type=text data="" status-code=404
+
+[Script]
+baidu_boxer = type=http-request, pattern=(?i)^https:\/\/boxer\.baidu\.com\/scheme\?(?:[^#?&]+&)*scheme, script-path=https://rucu6.pages.dev/Scripts/baidu/baiduNoRedirect.js, requires-body=true
+
+baidu_home = type=http-response, pattern=(?i)^https:\/\/(?:www|m)\.baidu\.com(\/|\/\?(tn=&)?from=\d+\w)?$, script-path=https://rucu6.pages.dev/Scripts/webpage/baidu-index.js, requires-body=true
+
+baidu_zhidao = type=http-response, pattern=(?i)^https:\/\/zhidao\.baidu\.com\/(?:question|index|\?(?:[^#?&]+&)*fr|\?(?:[^#?&]+&)*word), script-path=https://rucu6.pages.dev/Scripts/webpage/baidu-zhidao.js, requires-body=true
+
+douban_web_ads = type=http-response, pattern=(?i)^https:\/\/m\.douban\.com\/(?:movie|tv)\/subject\/, script-path=https://rucu6.pages.dev/Scripts/webpage/myblockads.js, requires-body=true
+
+guanying_web_ads = type=http-response, pattern=(?i)^https:\/\/www\.(?:hgeme|xn--wcv59z)\.com\/, script-path=https://rucu6.pages.dev/Scripts/webpage/myblockads.js, requires-body=true
+
+yihuagong_hash_ad = type=http-response, pattern=(?i)^https:\/\/(?:yhg007\.com|[a-z]{8}\.111107\d\.xyz)\/hash\/(?:[a-fA-F0-9]{40}|[A-Z2-7]{32})\.html, script-path=https://rucu6.pages.dev/Scripts/webpage/myblockads.js, requires-body=true
+
+yihuagong_search_ads = type=http-response, pattern=(?i)^https:\/\/(?:yhg007\.com|[a-z]{8}\.111107\d\.xyz)\/search-[^\/]+\.html, script-path=https://rucu6.pages.dev/Scripts/webpage/myblockads.js, requires-body=true
+
+18hlw_web_ads = type=http-response, pattern=(?i)^https:\/\/(?:18hlw\.com|8olbt\.imsatcmn\.cc)\/, script-path=https://rucu6.pages.dev/Scripts/webpage/myblockads.js, requires-body=true
+
+javrk_web_ads = type=http-response, pattern=(?i)^https:\/\/javranking\.cc\/(?:zh-hans|en)\/, script-path=https://rucu6.pages.dev/Scripts/webpage/myblockads.js, requires-body=true
+
+52ywy_web_ads = type=http-response, pattern=(?i)^https:\/\/miniapp2\.52ywy\.com\/(?:ywyminiappbot\/(?:getLatest|getLatestAll|getCategoryVideos|getSearch|series|movies|tv|av|getbloger)|player\/getPlayer)(\?|$), script-path=https://rucu6.pages.dev/Scripts/webpage/52ywy.js, requires-body=true
+
+zmq_web_ads = type=http-response, pattern=(?i)^https?:\/\/[^\/]*zimuquan[^\/]*\/index\.php\/vod\/play\/, script-path=https://rucu6.pages.dev/Scripts/webpage/zimuquan.js, requires-body=true
+
+ehentai_web_ads = type=http-response, pattern=(?i)^https:\/\/e-hentai\.org\/g\/, script-path=https://rucu6.pages.dev/Scripts/webpage/ehentai.js, requires-body=true
+
+hanime_web_ads = type=http-response, pattern=(?i)^https:\/\/hanime1\.me\/(?!(favicon|css|js|cdn-cgi|load)), script-path=https://rucu6.pages.dev/Scripts/webpage/hanime.js, requires-body=true
+
+javdb_web_ads = type=http-response, pattern=(?i)^https:\/\/javdb\.com\/(?!over18\?), script-path=https://rucu6.pages.dev/Scripts/webpage/myblockads.js, requires-body=true
+
+missav_web_ads = type=http-response, pattern=(?i)^https:\/\/missav\.(?:ai|fans|ws)\/(?!favicon)(?!(build|fonts|img|js|api|cdn-cgi)\/)., script-path=https://rucu6.pages.dev/Scripts/webpage/missav.js, requires-body=true
+
+pornhub_web_ads = type=http-response, pattern=(?i)^https:\/\/cn\.pornhub\.com\/(?!api\/|front\/|get-allowed-cookies\?|manifest\.|svvt\/|user\/|utils\/), script-path=https://rucu6.pages.dev/Scripts/webpage/pornhub.js, requires-body=true
+
+wumaobi_web_ads = type=http-response, pattern=(?i)^https:\/\/(?:baihubi\.com|baihuse\.com|paipancon\.com|wumaob\.com|wumaobi\.com|wumaobi\.org)\/, script-path=https://rucu6.pages.dev/Scripts/webpage/myblockads.js, requires-body=true
+
+[MITM]
+hostname = %APPEND% *.google.cn, asserts.avple.tv, kelee.one, rule.kelee.one, e-hentai.org, exhentai.org, *.pornhub.com, boxer.baidu.com, m.baidu.com, www.baidu.com, zhidao.baidu.com, m.douban.com, www.hgeme.com, www.xn--wcv59z.com, yhg007.com, *.111107?.xyz, 18hlw.com, 8olbt.imsatcmn.cc, javranking.cc, miniapp2.52ywy.com, *.zimuquan*.top, *.zimuquan*.uk, *.zimuquan*.com, hanime1.me, javdb.com, missav.ai, missav.fans, missav.ws, wumaobi.com, paipancon.com, baihuse.com, wumaob.com, wumaobi.org, baihubi.com

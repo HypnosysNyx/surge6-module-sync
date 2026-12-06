@@ -1,0 +1,7 @@
+#!name=小猫广告拦截 Pro
+#!desc=上游 https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoAdBlockPro.js · 同步 2026-12-06 UTC · XiaoMaoAdBlockPro
+[Script]
+abcp = type=http-response, pattern=https:\/\/api\.adblockpro\.app\/verify, script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/abcp.js, requires-body=true, max-size=-1, timeout=60
+
+[MITM]
+hostname = %APPEND% api.adblockpro.app

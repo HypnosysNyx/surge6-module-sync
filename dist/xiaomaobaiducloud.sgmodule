@@ -1,0 +1,46 @@
+#!name=小猫百度网盘
+#!desc=上游 https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoBaiDuCloud.js · 同步 2026-12-06 UTC · XiaoMaoBaiDuCloud
+[Map Local]
+https:\/\/staticsns\.cdn\.bcebos\.com\/amis\/.+\.(jpg|png|jpeg|gif)$ data-type=text data=" " status-code=200
+
+https:\/\/pan\.baidu\.com\/imbox\/msg\/pull data-type=text data=" " status-code=200
+
+https:\/\/pan\.baidu\.com\/api\/version\/getlatestversion data-type=text data=" " status-code=200
+
+https:\/\/pan\.baidu\.com\/rest\/\d\.\d\/membership\/product data-type=text data=" " status-code=200
+
+https:\/\/pan\.baidu\.com\/rest\/\d\.\d\/membership\/level data-type=text data=" " status-code=200
+
+https:\/\/pan\.baidu\.com\/rest\/\d\.\d\/membership\/activity data-type=text data=" " status-code=200
+
+https:\/\/pan\.baidu\.com\/act\/api\/conf data-type=text data=" " status-code=200
+
+https:\/\/pan\.baidu\.com\/act\/v2\/welfare\/list data-type=text data=" " status-code=200
+
+https:\/\/pan\.baidu\.com\/api\/getconfig data-type=text data=" " status-code=200
+
+https:\/\/pan\.baidu\.com\/rest\/\d\.\d\/membership\/proxy\/guide data-type=text data=" " status-code=200
+
+https:\/\/pan\.baidu\.com\/api\/taskscore\/tasklist data-type=text data=" " status-code=200
+
+https:\/\/pan\.baidu\.com\/rest\/\d\.\d\/xpan\/smartprogram data-type=text data=" " status-code=200
+
+https:\/\/sf3-fe-tos\.pglstatp-toutiao\.com\/obj\/ad-pattern\/renderer data-type=text data=" " status-code=200
+
+[Script]
+bdc = type=http-response, pattern=https:\/\/pan\.baidu\.com\/rest\/\d\.\d\/membership\/user, script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/bdc.js, requires-body=true, max-size=-1, timeout=60
+
+bdc (2) = type=http-response, pattern=https:\/\/pan\.baidu\.com\/act\/v2\/membergrow\/my, script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/bdc.js, requires-body=true, max-size=-1, timeout=60
+
+bdc (3) = type=http-response, pattern=https:\/\/pan\.baidu\.com\/story\/diff, script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/bdc.js, requires-body=true, max-size=-1, timeout=60
+
+bdc (4) = type=http-response, pattern=https:\/\/pan\.baidu\.com\/dosp\/opconf\/list, script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/bdc.js, requires-body=true, max-size=-1, timeout=60
+
+bdc (5) = type=http-response, pattern=https:\/\/pan\.baidu\.com\/api\/user\/getinfo, script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/bdc.js, requires-body=true, max-size=-1, timeout=60
+
+bdc (6) = type=http-response, pattern=https:\/\/pan\.baidu\.com\/act\/api\/activityentry, script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/bdc.js, requires-body=true, max-size=-1, timeout=60
+
+bdc (7) = type=http-response, pattern=https:\/\/pan\.baidu\.com\/api\/singkil\/bindquery, script-path=https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/source/bdc.js, requires-body=true, max-size=-1, timeout=60
+
+[MITM]
+hostname = %APPEND% pan.baidu.com, sf3-fe-tos.pglstatp-toutiao.com

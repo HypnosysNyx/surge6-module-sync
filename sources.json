@@ -1,0 +1,104 @@
+[
+  {
+    "id": 1,
+    "slug": "xiaomaobaiducloud",
+    "name": "小猫百度网盘",
+    "source_type": "qx-rewrite",
+    "upstream_url": "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoBaiDuCloud.js",
+    "arguments": {},
+    "enabled": true
+  },
+  {
+    "id": 2,
+    "slug": "bdcloud",
+    "name": "百度网盘 chxm1023",
+    "source_type": "qx-rewrite",
+    "upstream_url": "https://raw.githubusercontent.com/chxm1023/Rewrite/main/bdcloud.js",
+    "arguments": {},
+    "enabled": true
+  },
+  {
+    "id": 3,
+    "slug": "webpage",
+    "name": "RuCu6 网页去广告",
+    "source_type": "loon-plugin",
+    "upstream_url": "https://rucu6.pages.dev/Plugins/webpage.lpx",
+    "arguments": {},
+    "enabled": true
+  },
+  {
+    "id": 13,
+    "slug": "prevent-dns-leaks",
+    "name": "DNS防泄露(其它)",
+    "source_type": "loon-plugin",
+    "upstream_url": "https://kelee.one/Tool/Loon/Lpx/Prevent_DNS_Leaks.lpx",
+    "arguments": {
+      "PROXY": "全球手动场景"
+    },
+    "enabled": true,
+    "policy_argument": "PROXY"
+  },
+  {
+    "id": 15,
+    "slug": "jjhl",
+    "name": "极简汇率chxm1023 2",
+    "source_type": "qx-rewrite",
+    "upstream_url": "https://raw.githubusercontent.com/chxm1023/Rewrite/main/jjhl.js",
+    "arguments": {},
+    "enabled": true
+  },
+  {
+    "id": 38,
+    "slug": "colorweather",
+    "name": "彩云天气会员",
+    "source_type": "loon-plugin",
+    "upstream_url": "https://yfamilys.com/plugin/colorweather.plugin",
+    "arguments": {},
+    "enabled": true
+  },
+  {
+    "id": 47,
+    "slug": "node-detection-tool",
+    "name": "节点检测工具",
+    "source_type": "loon-plugin",
+    "upstream_url": "https://kelee.one/Tool/Loon/Lpx/Node_detection_tool.lpx",
+    "arguments": {},
+    "enabled": true
+  },
+  {
+    "id": 75,
+    "slug": "xiaomaoadblockpro",
+    "name": "小猫广告拦截 Pro",
+    "source_type": "qx-rewrite",
+    "upstream_url": "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoAdBlockPro.js",
+    "arguments": {},
+    "enabled": true
+  },
+  {
+    "id": 80,
+    "slug": "chigua-clean",
+    "name": "吃瓜去广告",
+    "source_type": "qx-rewrite",
+    "upstream_url": "https://raw.githubusercontent.com/Yuheng0101/X/main/Scripts/Chigua/Chigua_Clean.js",
+    "arguments": {},
+    "enabled": true
+  },
+  {
+    "id": 85,
+    "slug": "myblockads",
+    "name": "MyBlockAds 广告拦截",
+    "source_type": "loon-plugin",
+    "upstream_url": "https://rucu6.pages.dev/Plugins/myblockads.lpx",
+    "arguments": {},
+    "enabled": true
+  },
+  {
+    "id": 90,
+    "slug": "pornhub",
+    "name": "Pornhub 去广告",
+    "source_type": "qx-rewrite",
+    "upstream_url": "https://raw.githubusercontent.com/ddgksf2013/Scripts/master/pornhub.js",
+    "arguments": {},
+    "enabled": true
+  }
+]

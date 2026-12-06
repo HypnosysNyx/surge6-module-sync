@@ -1,0 +1,32 @@
+#!name=DNS防泄露(其它)
+#!desc=上游 https://kelee.one/Tool/Loon/Lpx/Prevent_DNS_Leaks.lpx · 同步 2026-12-06 UTC · 专为小白设计的DNS防泄露
+#!author=非正常人类研究中心
+#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/Other_icon/120px/Prevent_DNS_Leaks.png
+#!category=DNS
+#!loon_version=3.5.1(998)
+#!homepage=https://hub.kelee.one
+#!date=2026-10-02 13:57:49
+
+[Rule]
+DOMAIN-SUFFIX,dnsleaktest.com,全球手动场景
+DOMAIN-SUFFIX,dnsleak.com,全球手动场景
+DOMAIN-SUFFIX,expressvpn.com,全球手动场景
+DOMAIN-SUFFIX,nordvpn.com,全球手动场景
+DOMAIN-SUFFIX,surfshark.com,全球手动场景
+DOMAIN-SUFFIX,ipleak.net,全球手动场景
+DOMAIN-SUFFIX,perfect-privacy.com,全球手动场景
+DOMAIN-SUFFIX,browserleaks.com,全球手动场景
+DOMAIN-SUFFIX,browserleaks.org,全球手动场景
+DOMAIN-SUFFIX,vpnunlimited.com,全球手动场景
+DOMAIN-SUFFIX,whoer.net,全球手动场景
+DOMAIN-SUFFIX,whrq.net,全球手动场景
+DOMAIN-SUFFIX,astrill.com,全球手动场景
+DOMAIN-SUFFIX,astrill.org,全球手动场景
+DOMAIN-SUFFIX,dnsleak.asn247.net,全球手动场景
+DOMAIN-SUFFIX,surfshark.com,全球手动场景
+DOMAIN-SUFFIX,surfsharkdns.com,全球手动场景
+DOMAIN-SUFFIX,pixelscan.net,全球手动场景
+DOMAIN,ipv4.ping0.cc,全球手动场景
+DOMAIN,ipv6.ping0.cc,全球手动场景
+DOMAIN-SUFFIX,ipapi.co,全球手动场景
+DOMAIN,ip-scan.adspower.net,全球手动场景
