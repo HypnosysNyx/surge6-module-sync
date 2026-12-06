@@ -40,7 +40,8 @@ SURGE_SYNC_ISOLATE_NETWORK=1 python3 sync_modules.py
 `dist/` 路径。`arguments` 覆盖上游默认值，`policy_map` 对齐主配置策略，`record_ids` 保留
 迁移记录编号。策略名新增时，同步更新 `bundle_policies.json`。列表顺序决定同一匹配规则的优先级。
 构建失败时，上次通过验证的总模块仍可用。`dist/bundle-manifest.json` 记录来源、实际跳过的
-内容、策略映射、各段行数、脚本 HTTP 状态和模块 SHA-256。
+内容、策略映射、各段行数、脚本 HTTP 状态和模块 SHA-256。TAG 的非标准端口上游临时
+不可用时，会使用经过 SHA-256 校验的上次快照，并在清单中标注。
 
 `python3 build_bundle.py --profile "$PROFILE"` 可针对本机主配置复验。脚本在内存里替换
 订阅 URL、Wi-Fi 名称并去掉注释，随后验证主配置与叠加结果。Actions 使用含映射策略的

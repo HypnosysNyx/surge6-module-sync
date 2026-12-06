@@ -144,8 +144,10 @@ def download(url, *, script=False):
                 return status, None
         except Invalid:
             raise
-        except (URLError, TimeoutError, OSError):
-            status = None
+        except URLError as error:
+            status = 'network-' + type(error.reason).__name__
+        except (TimeoutError, OSError) as error:
+            status = 'network-' + type(error).__name__
         if attempt < 2:
             time.sleep(attempt + 1)
     return status, None
@@ -163,6 +165,13 @@ def load_module(source, dist, cache):
     if cache and (cached := cache / (sha256(url.encode()).hexdigest() + '.sgmodule')).is_file():
         return 'cache', decode_body(cached.read_bytes())
     status, body = download(url)
+    if body is None and source.get('fallback_sha256') and (
+            isinstance(status, str) or status in {403, 408, 425, 429, 500, 502, 503, 504}):
+        snapshot = ROOT / 'vendor' / 'upstream' / (source['slug'] + '.sgmodule')
+        raw = snapshot.read_bytes()
+        if sha256(raw).hexdigest() != source['fallback_sha256']:
+            raise Invalid(f'{source["slug"]}: upstream snapshot hash mismatch')
+        return f'snapshot ({status})', decode_body(raw)
     if cache and body is not None:
         atomic_write(cached, body.encode())
     return status, body
@@ -343,7 +352,7 @@ def gather(sources, dist, cache, workers):
                            'url': s['url'], 'status': 'disabled', 'contributed_lines': 0,
                            'omissions': [], 'policy_mappings': {}, 'script_renames': {},
                            'panel_renames': {}} for s in sources}
-    inputs = []
+    inputs, failures = [], []
     jobs = [s for s in sources if s['enabled']]
     with ThreadPoolExecutor(max_workers=workers) as pool:
         downloads = pool.map(lambda s: load_module(s, dist, cache), jobs)
@@ -354,7 +363,8 @@ def gather(sources, dist, cache, workers):
                 if status in {404, 410} and s.get('known_dead_source'):
                     report.update(status='omitted', reason=s['known_dead_source'])
                     continue
-                raise Invalid(f'{s["slug"]}: upstream download failed ({status})')
+                failures.append(f'{s["slug"]}: upstream download failed ({status})')
+                continue
             report['source_sha256'] = sha256(body.encode()).hexdigest()
             if reason := s.get('exclude_reason'):
                 report.update(status='omitted', reason=reason)
@@ -377,6 +387,8 @@ def gather(sources, dist, cache, workers):
                 inputs.append((s, sections, scripts, report))
             except Invalid as error:
                 raise Invalid(f'{s["slug"]}: {error}') from None
+        if failures:
+            raise Invalid('; '.join(failures))
         urls = sorted({url for _, _, scripts, _ in inputs for url, _ in scripts})
         probes = dict(zip(urls, pool.map(lambda u: download(u, script=True)[0], urls)))
     for i, (url, status) in enumerate(probes.items(), 1):

@@ -71,10 +71,11 @@
     "url": "https://nys4f2st.nvidia.cn.com:8443/tag.sgmodule",
     "arguments": {},
     "policy_map": {},
-    "notes": "迁移清单 Group 2A。",
+    "notes": "每次优先访问 TAG 上游 :8443。连接或临时 HTTP 失败时，使用 vendor/upstream 中经过 SHA-256 校验的副本。工作流清单记录实际来源。",
     "record_ids": [
       5
-    ]
+    ],
+    "fallback_sha256": "2540b62fb7992477e7cdddaaecc2ab9e2a0e461349467f68fcba9e2676c64a65"
   },
   {
     "id": 6,
