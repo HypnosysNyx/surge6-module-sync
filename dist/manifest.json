@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "synced_at": "2026-12-06T18:08:56Z",
+  "synced_at": "2026-12-06T18:12:04Z",
   "counts": {
     "ok": 11,
     "failed": 0,
@@ -12,7 +12,7 @@
       "file": "xiaomaobaiducloud.sgmodule",
       "upstream_url": "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoBaiDuCloud.js",
       "sha256": "83f0f400b21a487fb7a8ae98025c963623b0f594c2542ee7ed0b9180df6db82c",
-      "synced_at": "2026-12-06T18:08:56Z",
+      "synced_at": "2026-12-06T18:12:04Z",
       "status": "ok",
       "sections": [
         "Map Local",
@@ -28,7 +28,7 @@
       "file": "bdcloud.sgmodule",
       "upstream_url": "https://raw.githubusercontent.com/chxm1023/Rewrite/main/bdcloud.js",
       "sha256": "dd85335c69d66c0cc7ef665a74383d5c1ac43a5c14384d46e4e9e56ddab542ae",
-      "synced_at": "2026-12-06T18:08:56Z",
+      "synced_at": "2026-12-06T18:12:04Z",
       "status": "ok",
       "sections": [
         "Script",
@@ -43,7 +43,7 @@
       "file": "webpage.sgmodule",
       "upstream_url": "https://rucu6.pages.dev/Plugins/webpage.lpx",
       "sha256": "61fb563052f0db8e1991a57bc2924ff5e451e477e377c0eaaa8dd17650c99abb",
-      "synced_at": "2026-12-06T18:08:56Z",
+      "synced_at": "2026-12-06T18:12:04Z",
       "status": "ok",
       "sections": [
         "URL Rewrite",
@@ -61,7 +61,7 @@
       "file": "prevent-dns-leaks.sgmodule",
       "upstream_url": "https://kelee.one/Tool/Loon/Lpx/Prevent_DNS_Leaks.lpx",
       "sha256": "b8d8f5d80525bc9a5bb3640fa7a8e5e3594fd80ae6cacf08308a4ef92798588f",
-      "synced_at": "2026-12-06T18:08:56Z",
+      "synced_at": "2026-12-06T18:12:04Z",
       "status": "ok",
       "sections": [
         "Rule"
@@ -75,7 +75,7 @@
       "file": "jjhl.sgmodule",
       "upstream_url": "https://raw.githubusercontent.com/chxm1023/Rewrite/main/jjhl.js",
       "sha256": "2bcba67e8535a5bd862a2068e2c70ae4655c88f1780bd414b2ccc07e1f080c12",
-      "synced_at": "2026-12-06T18:08:56Z",
+      "synced_at": "2026-12-06T18:12:04Z",
       "status": "ok",
       "sections": [
         "Script",
@@ -90,7 +90,7 @@
       "file": "colorweather.sgmodule",
       "upstream_url": "https://yfamilys.com/plugin/colorweather.plugin",
       "sha256": "fcfb10d4c51a0cd0a51771b0e91b93f1c4191ce6145c8dca9a50d549f702e54c",
-      "synced_at": "2026-12-06T18:08:56Z",
+      "synced_at": "2026-12-06T18:12:04Z",
       "status": "ok",
       "sections": [
         "URL Rewrite",
@@ -106,7 +106,7 @@
       "file": "node-detection-tool.sgmodule",
       "upstream_url": "https://kelee.one/Tool/Loon/Lpx/Node_detection_tool.lpx",
       "sha256": "9655c5a6bc10f484f29462dc0b21583f06c5d9058d2c0a6e8a20d489f8cd81f3",
-      "synced_at": "2026-12-06T18:08:56Z",
+      "synced_at": "2026-12-06T18:12:04Z",
       "status": "ok",
       "sections": [
         "Script"
@@ -120,7 +120,7 @@
       "file": "xiaomaoadblockpro.sgmodule",
       "upstream_url": "https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoAdBlockPro.js",
       "sha256": "21600c106a5d32d7ec96ae0307b8792f7a9d15d0651fecfa7274b2e0eb25a35b",
-      "synced_at": "2026-12-06T18:08:56Z",
+      "synced_at": "2026-12-06T18:12:04Z",
       "status": "ok",
       "sections": [
         "Script",
@@ -135,7 +135,7 @@
       "file": "chigua-clean.sgmodule",
       "upstream_url": "https://raw.githubusercontent.com/Yuheng0101/X/main/Scripts/Chigua/Chigua_Clean.js",
       "sha256": "480391cddb86d7852ef77a460e7e04244cb68f8d05b024ef9c477485a185ffa8",
-      "synced_at": "2026-12-06T18:08:56Z",
+      "synced_at": "2026-12-06T18:12:04Z",
       "status": "ok",
       "sections": [
         "Script",
@@ -150,7 +150,7 @@
       "file": "myblockads.sgmodule",
       "upstream_url": "https://rucu6.pages.dev/Plugins/myblockads.lpx",
       "sha256": "7ada11eb0a2e5b2ab36acb7853dc82fd1b2836d9b709785e3bda5adf5639db06",
-      "synced_at": "2026-12-06T18:08:56Z",
+      "synced_at": "2026-12-06T18:12:04Z",
       "status": "ok",
       "sections": [
         "Rule",
@@ -168,7 +168,7 @@
       "file": "pornhub.sgmodule",
       "upstream_url": "https://raw.githubusercontent.com/ddgksf2013/Scripts/master/pornhub.js",
       "sha256": "fde326ab211ac2e4ed2f13eeda38144579f0766e52287c8341a61afd23888570",
-      "synced_at": "2026-12-06T18:08:56Z",
+      "synced_at": "2026-12-06T18:12:04Z",
       "status": "ok",
       "sections": [
         "Map Local",

@@ -37,8 +37,8 @@
   ],
   "mitm_hostnames": 1509,
   "script_http_counts": {
-    "206": 102,
-    "200": 22,
+    "206": 101,
+    "200": 23,
     "404": 1
   },
   "modules": [
@@ -130,7 +130,7 @@
       "policy_mappings": {},
       "script_renames": {},
       "panel_renames": {},
-      "fetch": 200,
+      "fetch": "snapshot (network-ConnectionResetError)",
       "source_sha256": "2540b62fb7992477e7cdddaaecc2ab9e2a0e461349467f68fcba9e2676c64a65",
       "expanded_arguments": []
     },
