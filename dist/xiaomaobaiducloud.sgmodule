@@ -1,5 +1,5 @@
 #!name=小猫百度网盘
-#!desc=上游 https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoBaiDuCloud.js · 同步 2026-12-06 UTC · XiaoMaoBaiDuCloud
+#!desc=上游 https://raw.githubusercontent.com/xiaomaoJT/QxScript/main/rewrite/boxJS/XiaoMaoBaiDuCloud.js · 同步 2026-12-07 UTC · XiaoMaoBaiDuCloud
 [Map Local]
 https:\/\/staticsns\.cdn\.bcebos\.com\/amis\/.+\.(jpg|png|jpeg|gif)$ data-type=text data=" " status-code=200
 

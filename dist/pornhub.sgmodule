@@ -1,5 +1,5 @@
 #!name=Pornhub 去广告
-#!desc=上游 https://raw.githubusercontent.com/ddgksf2013/Scripts/master/pornhub.js · 同步 2026-12-06 UTC · pornhub
+#!desc=上游 https://raw.githubusercontent.com/ddgksf2013/Scripts/master/pornhub.js · 同步 2026-12-07 UTC · pornhub
 [Map Local]
 ^https:\/\/(cn|www)\.pornhub\.com\/_xa\/ads data-type=text data="{}" status-code=200 header="Content-Type:application/json"
 
